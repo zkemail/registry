@@ -43,7 +43,7 @@ public inputs never change, only `DKIM_REGISTRY`'s stored state does.
 
 ## Sequence
 
-Proof used throughout (unchanged): [`fece17c3-f3ed-4833-bbf9-eccdf530d474`](https://registry-staging.onrender.com/e94e7f93-7575-4e26-a147-de894b19ce3e/proofs/fece17c3-f3ed-4833-bbf9-eccdf530d474) (the same proof exercised by `zk-email-sdk-js`'s CI integration test). `domainHash = keccak256("x.com")` = `0xbbcc9f0af825b951a41a390086b09f7d8b4c4434d5315255b2ab6ffee1e8c781`; `keyHash` (`publicInputs[0]` of this proof) = `0x0462b6e208f3552371d7c7d2fbeb31691e5f789b9e5f0bdfaa68a6a84f01d9aa`.
+Proof used throughout (unchanged): [`fece17c3-f3ed-4833-bbf9-eccdf530d474`](https://registry-staging.azure.coursetexts.org/e94e7f93-7575-4e26-a147-de894b19ce3e/proofs/fece17c3-f3ed-4833-bbf9-eccdf530d474) (the same proof exercised by `zk-email-sdk-js`'s CI integration test). `domainHash = keccak256("x.com")` = `0xbbcc9f0af825b951a41a390086b09f7d8b4c4434d5315255b2ab6ffee1e8c781`; `keyHash` (`publicInputs[0]` of this proof) = `0x0462b6e208f3552371d7c7d2fbeb31691e5f789b9e5f0bdfaa68a6a84f01d9aa`.
 
 | # | Call | Tx | Block | Status | Result |
 | --- | --- | --- | --- | --- | --- |

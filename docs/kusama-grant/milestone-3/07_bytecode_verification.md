@@ -6,7 +6,7 @@ Verifier contracts are generated and deployed dynamically per blueprint by the r
 
 | Field | Value |
 | --- | --- |
-| Blueprint | [`zkemailverify/kusama_grant_paseo_e2e`](https://registry-staging.onrender.com/e94e7f93-7575-4e26-a147-de894b19ce3e/versions) (`e94e7f93-7575-4e26-a147-de894b19ce3e`) |
+| Blueprint | [`zkemailverify/kusama_grant_paseo_e2e`](https://registry-staging.azure.coursetexts.org/e94e7f93-7575-4e26-a147-de894b19ce3e/versions) (`e94e7f93-7575-4e26-a147-de894b19ce3e`) |
 | Contract | `ZKEmailVerifier` |
 | Network | Polkadot Hub Testnet (Paseo Testnet), chain ID `420420417` |
 | Address | [`0x72616B78d29d0cccBfEec1bf00E108885286D2f3`](https://blockscout-testnet.polkadot.io/address/0x72616B78d29d0cccBfEec1bf00E108885286D2f3) |
@@ -20,7 +20,7 @@ Verifier contracts are generated and deployed dynamically per blueprint by the r
 
 Every compiled blueprint has a downloadable `circuit.zip` containing the contract source, its `hardhat.config.ts`, and a `package.json` with the exact build script used to compile it:
 
-[`https://registry-staging.onrender.com/e94e7f93-7575-4e26-a147-de894b19ce3e/download`](https://registry-staging.onrender.com/e94e7f93-7575-4e26-a147-de894b19ce3e/download)
+[`https://registry-staging.azure.coursetexts.org/e94e7f93-7575-4e26-a147-de894b19ce3e/download`](https://registry-staging.azure.coursetexts.org/e94e7f93-7575-4e26-a147-de894b19ce3e/download)
 
 `circuit.zip` is listed under "Downloads for Server Side Circom". Unzip it - the `contracts/` directory is a self-contained Hardhat project.
 
